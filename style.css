@@ -349,3 +349,15 @@ html { scroll-behavior: smooth; }
 .project-form .form-note{max-width:650px;color:#858d98;font-size:.68rem;line-height:1.75}
 .project-form .form-feedback{min-height:1em;margin:0;color:#d8b77d;font-size:.75rem}
 @media(max-width:640px){.project-form .form-row{grid-template-columns:1fr}.project-form .btn{width:100%}}
+/* SubKit Studio full header logo */
+.studio-page .brand {
+  gap: 0;
+}
+
+.studio-page .brand-logo {
+  width: auto;
+  height: 46px;
+  max-width: 230px;
+  object-fit: contain;
+  border-radius: 0;
+}
