@@ -359,5 +359,26 @@ html { scroll-behavior: smooth; }
   height: 46px;
   max-width: 230px;
   object-fit: contain;
+  border-radius: 0;/* SubKit Studio header logo */
+.studio-page .brand {
+  display: flex;
+  align-items: center;
+  gap: 0;
+}
+
+.studio-page .brand-logo {
+  display: block;
+  width: 220px;
+  height: 65px;
+  max-width: none;
+  object-fit: contain;
   border-radius: 0;
+}
+
+@media (max-width: 640px) {
+  .studio-page .brand-logo {
+    width: 175px;
+    height: 55px;
+  }
+}
 }
