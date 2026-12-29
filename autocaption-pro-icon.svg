@@ -1,7 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
-<rect width="128" height="128" rx="26" fill="#171D2A"/>
-<rect x="22" y="24" width="84" height="54" rx="13" fill="#F4F6FA"/>
-<rect x="34" y="38" width="49" height="8" rx="4" fill="#171D2A"/>
-<rect x="34" y="54" width="61" height="8" rx="4" fill="#171D2A"/>
-<path d="M22 96h84" stroke="#FF832B" stroke-width="12" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#202938"/>
+      <stop offset="1" stop-color="#0C1018"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFB064"/>
+      <stop offset="1" stop-color="#FF832B"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <rect x="17" y="17" width="94" height="94" rx="21" fill="none" stroke="#FFFFFF" stroke-opacity=".09"/>
+  <path d="M37 39h54a9 9 0 0 1 9 9v32a9 9 0 0 1-9 9H37a9 9 0 0 1-9-9V48a9 9 0 0 1 9-9Z" fill="#F4F6FA"/>
+  <path d="M40 53h29M40 66h42" stroke="#202938" stroke-width="6" stroke-linecap="round"/>
+  <path d="M40 79h18" stroke="#202938" stroke-width="6" stroke-linecap="round"/>
+  <path d="M80 76V55l18 10.5Z" fill="url(#accent)"/>
+  <path d="M29 101h70" stroke="url(#accent)" stroke-width="7" stroke-linecap="round"/>
 </svg>
