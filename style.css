@@ -176,6 +176,8 @@ main { flex: 1; padding: 44px 20px 60px; }
 .work-section{padding-top:92px}
 .featured-project{display:grid;grid-template-columns:1.12fr .88fr;overflow:hidden;border:1px solid var(--border);border-radius:16px;background:var(--panel)}
 .project-art{min-height:310px;background:radial-gradient(circle at 50% 50%,rgba(255,131,43,.15),transparent 58%),#111925;display:flex;align-items:center;justify-content:center;padding:38px;position:relative}
+.project-art-real{min-width:0;min-height:310px;padding:24px;overflow:hidden}.project-art-real img{display:block;width:100%;max-width:560px;height:280px;object-fit:contain;margin:auto;border-radius:8px;box-shadow:0 16px 40px rgba(0,0,0,.35)}
+@media(max-width:640px){.project-art-real{min-height:0;padding:14px}.project-art-real img{height:auto;max-height:230px;width:100%;object-fit:contain}}
 .project-window{width:100%;max-width:470px;border:1px solid #3B485B;border-radius:9px;overflow:hidden;background:#0D131D;transform:rotate(-2deg);box-shadow:0 20px 50px rgba(0,0,0,.4)}
 .project-window-head{display:flex;justify-content:space-between;padding:10px 12px;color:#9AA8BA;font:700 .53rem Consolas,monospace;border-bottom:1px solid #283345}
 .project-window-head span:last-child{color:#43D7A1}
