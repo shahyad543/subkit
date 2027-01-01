@@ -6,8 +6,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="apple-touch-icon" href="/favicon.svg">
-<title>Free SRT, VTT &amp; ASS Subtitle Converter | SubKit</title>
-<meta name="description" content="Convert subtitle files between SRT, VTT and ASS formats for free. Runs in your browser with no upload or signup.">
+<title>SRT to VTT Converter Online Free | SubKit</title>
+<meta name="description" content="Convert SRT subtitles to WebVTT online for free. Also convert VTT and ASS files. Private, browser-based conversion with no upload or signup.">
 <meta name="keywords" content="srt to vtt, srt to ass, vtt to srt, ass to srt, subtitle converter online, free subtitle converter">
 <link rel="canonical" href="https://subkit.online/srt-converter.html">
 <link rel="stylesheet" href="style.css">
@@ -28,8 +28,8 @@
 </header>
 
 <main class="wrap tool-page">
-  <h1>Subtitle Converter — SRT, VTT, ASS</h1>
-  <p class="page-sub">Drop any SRT, WebVTT or ASS file below. The input format is detected automatically — pick the output format and download. Everything happens inside your browser.</p>
+  <h1>SRT to VTT Converter</h1>
+  <p class="page-sub">Convert an SRT subtitle file to WebVTT (VTT) for websites and HTML5 video players. Open your file, choose VTT as the output format and download the converted subtitles. You can also convert VTT and ASS files to other supported formats. Everything runs in your browser.</p>
 
   <section class="panel">
     <div class="panel-head">
@@ -64,6 +64,18 @@
   </section>
 
   <section class="seo-text">
+    <h2>How to convert SRT to VTT</h2>
+    <ol>
+      <li>Open your <strong>.srt</strong> subtitle file using the Open file button, or paste its contents into the input box.</li>
+      <li>Under Output format, select <strong>WebVTT (.vtt)</strong>.</li>
+      <li>Click <strong>Convert</strong> to create the WebVTT subtitles.</li>
+      <li>Click <strong>Download</strong> to save the converted .vtt file.</li>
+    </ol>
+    <h2>What changes when SRT is converted to VTT?</h2>
+    <p>WebVTT starts with a <code>WEBVTT</code> header. Its timestamps use a dot before milliseconds instead of the comma used by SRT. For example:</p>
+    <pre><code>SRT:  00:00:01,000 --&gt; 00:00:03,500
+VTT:  00:00:01.000 --&gt; 00:00:03.500</code></pre>
+    <p>The converter keeps the subtitle text and cue timing while changing the format syntax. It does not translate or rewrite your subtitles.</p>
     <h2>Which subtitle format should I convert to?</h2>
     <p><strong>SRT → VTT:</strong> you are embedding subtitles in a website or HTML5 player — the
     <code>&lt;track&gt;</code> element only accepts WebVTT. The conversion is lossless: only the
@@ -74,9 +86,11 @@
     <p><strong>ASS/VTT → SRT:</strong> you are uploading to YouTube or handing the file to a video
     editor. Be aware this direction is lossy: ASS override tags, positioning and styling are stripped,
     leaving only text and timing.</p>
+    <h2>Can I convert VTT or ASS files too?</h2>
+    <p>Yes. Choose SRT, WebVTT or ASS from the output format menu. The converter detects the input format automatically and supports conversion between these subtitle formats. Some styling and positioning information may be lost when converting ASS or VTT to SRT.</p>
     <h2>Is any file uploaded to a server?</h2>
-    <p>No. SubKit's converter is a few hundred lines of JavaScript that run in your browser tab.
-    Your subtitles are never transmitted, stored or logged — it works offline too, once the page has loaded.</p>
+    <p>No. SubKit's converter runs in your browser. Your subtitle file is not uploaded to our server. Conversion can also work offline after the page has loaded.</p>
+    <p>Need to clean a subtitle file before converting it? Try the <a href="srt-cleaner.html">free SRT Cleaner</a>. If the timing is out of sync, use the <a href="subtitle-shifter.html">Subtitle Shifter</a> first.</p>
   </section>
 </main>
 
